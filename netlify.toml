@@ -22,6 +22,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "https://phandc.com/*"
+  to = "https://www.phandc.net/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.phandc.com/*"
+  to = "https://www.phandc.net/:splat"
+  status = 301
+  force = true
+
 # Report-only CSP so a missing host is visible without blanking the page.
 # Tina, Cloudinary, YouTube, Analytics, and Netlify reCAPTCHA are allowed.
 [[headers]]
