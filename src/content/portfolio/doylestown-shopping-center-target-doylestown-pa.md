@@ -5,7 +5,7 @@ description: 'PH&C combined three spaces at the Doylestown Shopping Center into 
 location: 'Doylestown, PA'
 client:
   - entity: src/content/entities/the-robbins-companies.md
-date: '2026-07-16'
+date: '2024-07-16'
 architect:
   - entity: src/content/entities/bignell-watkins-hasser.md
 engineer:
