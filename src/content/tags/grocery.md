@@ -5,7 +5,7 @@ image: 'https://res.cloudinary.com/djkpy86pu/image/upload/v1773692522/images/por
 parent: src/content/tags/retail.md
 ---
 
-Grocery stores combine a retailer's prototype with a local site, and the two have to agree. PH\&C manages the development and construction of grocery stores and supermarkets across the region, working with retailers such as Aldi, Giant, Lidl, ShopRite and Whole Foods.
+Grocery stores combine a retailer's prototype with a local site, and the two have to agree. PH\&C manages the development and construction of grocery stores and supermarkets across the region, working with retailers such as **Aldi, Giant, Lidl, ShopRite and Whole Foods.**
 
 Our experience spans ground-up construction, existing shell conversions to grocery prototypes, and grocery-anchored shopping center developments.
 
