@@ -3,6 +3,7 @@ published: true
 title: 'ShopRite Supermarket - South Brunswick, NJ'
 description: 'For a new ShopRite on US-1 in South Brunswick, NJ, PH&C value-engineered the retaining walls and stormwater basins, then managed site construction.'
 location: 'South Brunswick, NJ'
+date: '2019-12-21'
 image: 'https://res.cloudinary.com/djkpy86pu/image/upload/v1773692522/images/portfolio/shoprite-supermarket-south-brunswick-nj/2021-11-03-15.11.04-scaled.jpg'
 gallery:
   - src: 'https://res.cloudinary.com/djkpy86pu/image/upload/v1773692522/images/portfolio/shoprite-supermarket-south-brunswick-nj/2021-11-03-15.11.04-scaled.jpg'
@@ -50,15 +51,16 @@ services:
   - environmental-permitting
   - project-estimating-value-engineering
 ---
+
 Development of a new state-of-the-art ShopRite Supermarket along the busy US-1 corridor benefitting the local community was a much needed improvement for this area of New Jersey. Modern storm water management features were designed and implemented, as well as a pedestrian trail connection adjacent to this busy intersection providing safe alternatives to driving.
 
 Our team worked with the Architect and Engineers to Value Engineer designs for more efficient constructability and hence reducing costs, including several retaining walls and storm water management features. We also managed the site construction and coordinated the building installation.
 
 Key Features:
 
-*   Conversion of existing storm water basin into a wetland habitat, and additional wetland basin created.
-*   Underground retention basins optimized for capacity, capabilities and effectiveness.
-*   Administered contracts and managed contractors for Site Lighting, Landscaping and Signage.
-*   Administered contract for the purchase of a pedestrian trail bridge and managed installation contractor.
+* Conversion of existing storm water basin into a wetland habitat, and additional wetland basin created.
+* Underground retention basins optimized for capacity, capabilities and effectiveness.
+* Administered contracts and managed contractors for Site Lighting, Landscaping and Signage.
+* Administered contract for the purchase of a pedestrian trail bridge and managed installation contractor.
 
 [ShopRite Website](https://shop.shoprite.com/store/d483123802)
